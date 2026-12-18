@@ -15,6 +15,7 @@ const Footer = () => {
           />{" "}
           &copy; 2025
         </p>
+        <a className="new-portfolio-link" href="/">Ver novo portfólio ↗</a>
       </div>
       <a href="#" className="top">
         <FaArrowUp />

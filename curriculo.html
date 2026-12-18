@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Resume of José Frota do Nascimento, Frontend and Full-Stack Developer.">
+  <title>José Frota do Nascimento | Resume</title>
+  <style>
+    :root { color-scheme: light; --ink: #192338; --muted: #526078; --accent: #4367b2; --line: #dce2ec; --paper: #fff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #edf0f5; color: var(--ink); font: 10.5pt/1.48 Arial, Helvetica, sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    .page { width: min(100% - 32px, 1000px); margin: 32px auto; padding: 42px 48px; background: var(--paper); box-shadow: 0 16px 50px #15264a1c; }
+    .toolbar { display: flex; justify-content: flex-end; margin: 0 auto 12px; width: min(100% - 32px, 1000px); }
+    .print-button { border: 0; border-radius: 7px; padding: 11px 17px; background: var(--accent); color: #fff; font-weight: 700; cursor: pointer; }
+    header { padding-bottom: 21px; border-bottom: 2px solid var(--accent); }
+    h1 { margin: 0; font-size: 27pt; line-height: 1.1; letter-spacing: -.04em; }
+    .headline { margin: 8px 0 14px; color: var(--accent); font-size: 11pt; font-weight: 700; letter-spacing: .07em; }
+    .contacts { display: flex; flex-wrap: wrap; gap: 5px 18px; color: var(--muted); font-size: 9pt; }
+    .contacts a { overflow-wrap: anywhere; }
+    .contacts a:hover { color: var(--accent); text-decoration: underline; }
+    .summary { margin: 21px 0 24px; }
+    h2 { margin: 0 0 11px; color: var(--accent); font-size: 11pt; letter-spacing: .1em; text-transform: uppercase; }
+    .summary p { margin: 0; color: #303c50; }
+    .content { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(220px, .85fr); gap: 32px; }
+    .section { margin: 0 0 22px; }
+    .job { margin-bottom: 18px; break-inside: avoid; }
+    .job-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+    h3 { margin: 0; font-size: 11.5pt; }
+    .date { flex: 0 0 auto; color: var(--accent); font-size: 8.5pt; font-weight: 700; }
+    .role { margin: 3px 0 6px; color: var(--muted); font-weight: 700; }
+    ul { margin: 6px 0 0; padding-left: 17px; }
+    li { margin: 0 0 4px; padding-left: 1px; }
+    .skills-group { margin-bottom: 12px; }
+    .skills-group h3 { margin-bottom: 3px; font-size: 9.5pt; }
+    .skills-group p, .education p, .language-list p { margin: 0; color: var(--muted); font-size: 9.25pt; }
+    .education-item { margin-bottom: 13px; break-inside: avoid; }
+    .education-item h3 { font-size: 10pt; }
+    .education-item p { margin-top: 3px; }
+    .language-list p { margin-bottom: 5px; }
+    @media (max-width: 700px) {
+      .page { width: 100%; margin: 0; padding: 28px 22px; box-shadow: none; }
+      .toolbar { width: 100%; padding: 12px 22px 0; margin: 0; background: white; }
+      .content { grid-template-columns: 1fr; gap: 0; }
+      .job-heading { align-items: flex-start; flex-direction: column; gap: 0; }
+      h1 { font-size: 23pt; }
+    }
+    @page { size: A4; margin: 13mm; }
+    @media print {
+      body { background: white; font-size: 9pt; line-height: 1.38; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .toolbar { display: none; }
+      .page { width: auto; max-width: none; margin: 0; padding: 0; box-shadow: none; }
+      h1 { font-size: 23pt; }
+      .summary { margin: 16px 0 18px; }
+      .content { gap: 25px; grid-template-columns: minmax(0, 1.65fr) minmax(190px, .85fr); }
+      .section { margin-bottom: 17px; }
+      .job { margin-bottom: 14px; }
+      .job li { margin-bottom: 3px; }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar"><button class="print-button" type="button" onclick="window.print()">Print / Save as PDF</button></div>
+  <main class="page">
+    <header>
+      <h1>José Frota do Nascimento</h1>
+      <p class="headline">FRONTEND DEVELOPER | REACT | JAVASCRIPT | TYPESCRIPT</p>
+      <div class="contacts">
+        <a href="mailto:jof_frota@hotmail.com">jof_frota@hotmail.com</a>
+        <a href="https://www.linkedin.com/in/jof-frota/">linkedin.com/in/jof-frota</a>
+        <a href="https://github.com/Jof92">github.com/Jof92</a>
+        <a href="https://frota-portfolio.vercel.app/">frota-portfolio.vercel.app</a>
+      </div>
+    </header>
+
+    <section class="summary">
+      <h2>Professional Summary</h2>
+      <p>Frontend and Full-Stack Developer with hands-on experience building and maintaining web applications using React, JavaScript, TypeScript and Next.js. Founder and developer of OnBox, a construction management SaaS application developed from concept to production. Experienced in responsive interfaces, reusable components, REST API integrations and relational databases. Combines software development skills with a background in business operations and process improvement, bringing a practical understanding of user needs and real-world business requirements.</p>
+    </section>
+
+    <div class="content">
+      <div>
+        <section class="section">
+          <h2>Professional Experience</h2>
+          <article class="job">
+            <div class="job-heading"><h3>OnBox</h3><span class="date">October 2025 – Present</span></div>
+            <p class="role">Founder &amp; Full-Stack Developer · <a href="https://www.onboxapp.com.br/">onboxapp.com.br</a></p>
+            <ul>
+              <li>Designed, developed and launched a construction management SaaS application from concept to production.</li>
+              <li>Built responsive interfaces and interactive features with React, Next.js, JavaScript and TypeScript.</li>
+              <li>Developed reusable components and workflows focused on usability and operational efficiency.</li>
+              <li>Integrated frontend features with REST APIs and PostgreSQL databases using Supabase.</li>
+              <li>Implemented interactive Kanban boards, digital construction reports, scheduling and task management.</li>
+              <li>Maintain and improve the application based on user feedback and real-world usage.</li>
+            </ul>
+          </article>
+          <article class="job">
+            <div class="job-heading"><h3>CDT Incorporações / Construtora Douglas</h3><span class="date">October 2020 – Present</span></div>
+            <p class="role">Business Operations, Planning &amp; Technology</p>
+            <ul>
+              <li>Identify operational bottlenecks and develop digital solutions to improve internal processes.</li>
+              <li>Develop and maintain internal web applications using JavaScript, React, TypeScript, HTML and CSS.</li>
+              <li>Build interfaces and application features from business requirements and operational workflows.</li>
+              <li>Work with databases, SQL queries and integrations to support business applications.</li>
+              <li>Develop Python automations to reduce repetitive tasks and improve operational efficiency.</li>
+              <li>Create Power BI dashboards and analytical reports to support management decisions.</li>
+              <li>Deploy, maintain and improve applications based on feedback from internal users.</li>
+            </ul>
+          </article>
+          <article class="job">
+            <div class="job-heading"><h3>Gaspar Tintas</h3><span class="date">October 2022 – April 2023</span></div>
+            <p class="role">Freelance Web Developer</p>
+            <ul>
+              <li>Developed web interfaces using HTML, CSS and JavaScript.</li>
+              <li>Created responsive layouts and frontend features focused on usability.</li>
+            </ul>
+          </article>
+        </section>
+      </div>
+
+      <aside>
+        <section class="section">
+          <h2>Technical Skills</h2>
+          <div class="skills-group"><h3>Frontend</h3><p>React, Next.js, JavaScript (ES6+), TypeScript, HTML5, CSS3</p></div>
+          <div class="skills-group"><h3>UI Development</h3><p>Responsive Design, Reusable Components, Interactive Interfaces</p></div>
+          <div class="skills-group"><h3>APIs &amp; Data</h3><p>REST APIs, JSON, XML, CSV, SQL</p></div>
+          <div class="skills-group"><h3>Backend &amp; Database</h3><p>Node.js, PostgreSQL, Supabase</p></div>
+          <div class="skills-group"><h3>Development Tools</h3><p>Git, GitHub, npm, Vercel</p></div>
+          <div class="skills-group"><h3>Additional</h3><p>Python Automation, Power BI, Advanced Excel</p></div>
+        </section>
+
+        <section class="section education">
+          <h2>Education</h2>
+          <div class="education-item"><h3>Associate Degree, Systems Analysis and Development</h3><p>UniFanor Wyden · 2022–2024</p></div>
+          <div class="education-item"><h3>Bachelor’s Degree, Business Administration</h3><p>FAMETRO / UNIFAMETRO · 2014–2017</p></div>
+          <div class="education-item"><h3>Technical Diploma, Building Construction</h3><p>SENAI · 2013–2014</p></div>
+        </section>
+
+        <section class="section language-list">
+          <h2>Languages</h2>
+          <p>Portuguese — Native</p>
+          <p>English — Advanced (C1)</p>
+          <p>Spanish — Intermediate (B1)</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,23 +1,297 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/src/assets/img/favi.png" sizes="64x64" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="geo.region" content="PT" />
-    <meta name="geo.country" content="PT" />
-    <meta name="geo.placename" content="Lisboa" />
-    <meta name="description" content="Portfólio de José, desenvolvedor frontend especializado em React JS em Portugal. Veja meus projetos e entre em contato para novos desafios." />
-    <script type="text/javascript">
-      (function(c,l,a,r,i,t,y){
-          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/rf1jpee5a5";
-          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-      })(window, document, "clarity", "script", "rf1jpee5a5");
-    </script>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#babafc">
+  <meta name="description" content="Portfólio de José Frota — desenvolvimento Full Stack, automação e dados.">
+  <title>José Frota | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <aside class="site-sidebar" aria-label="Navegação e preferências">
+    <a class="brand" href="#inicio" aria-label="José Frota, início" data-pt-aria="José Frota, início" data-en-aria="José Frota, home">
+      <img src="src/assets/img/favi.png" alt="" aria-hidden="true"><span>José Frota</span>
+    </a>
+    <nav class="main-nav" id="main-navigation" aria-label="Navegação principal" data-pt-aria="Navegação principal" data-en-aria="Main navigation">
+      <a class="active" href="#inicio" data-pt="Início" data-en="Home">Início</a>
+      <a href="#sobre" data-pt="Sobre" data-en="About">Sobre</a>
+      <a href="#tecnologias" data-pt="Habilidades" data-en="My skills">Habilidades</a>
+      <a href="#projetos" data-pt="Projetos" data-en="Projects">Projetos</a>
+      <a href="#experiencia" data-pt="Experiência" data-en="Experience">Experiência</a>
+      <a href="#contato" data-pt="Contato" data-en="Contact">Contato</a>
+    </nav>
+    <div class="sidebar-preferences">
+      <div class="language-switch" role="group" aria-label="Selecionar idioma" data-pt-aria="Selecionar idioma" data-en-aria="Select language">
+        <button class="language-option active" type="button" data-language="pt" aria-pressed="true" title="Português">PT</button>
+        <button class="language-option" type="button" data-language="en" aria-pressed="false" title="English">EN</button>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Alternar tema" title="Alternar tema">☾</button>
+    </div>
+  </aside>
+
+  <main>
+    <div class="intro-stack">
+    <section class="hero section-light" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow" data-pt="// Desenvolvedor Full Stack" data-en="// Full-Stack Developer">// Desenvolvedor Full Stack</p>
+        <h1><span class="hero-greeting" data-pt="Olá, sou" data-en="Hello, I’m">Olá, sou</span><br><span class="hero-name">José Frota</span><i class="typing-caret"></i></h1>
+        <h2 data-pt="Desenvolvedor Frontend &amp; Full Stack | React | JavaScript | TypeScript" data-en="Frontend &amp; Full-Stack Developer | React | JavaScript | TypeScript">Desenvolvedor Frontend &amp; Full Stack | React | JavaScript | TypeScript</h2>
+        <p class="hero-description" data-pt="Transformo desafios de negócio em aplicações web, integrações e automações úteis para pessoas e equipes." data-en="I turn business challenges into web applications, integrations, and automation that help people and teams work better.">Transformo desafios de negócio em aplicações web, integrações e automações úteis para pessoas e equipes.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projetos"><span data-pt="Ver meus projetos" data-en="View my projects">Ver meus projetos</span> <span>→</span></a>
+          <a class="button button-outline" href="mailto:jof_frota@hotmail.com">✉ <span data-pt="Entrar em contato" data-en="Get in touch">Entrar em contato</span></a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <span class="floating-tech tech-react"><img src="assets/tech-icons/react.svg" alt=""></span>
+        <span class="floating-tech tech-js"><img src="assets/tech-icons/javascript.svg" alt=""></span>
+        <span class="floating-tech tech-ts"><img src="assets/tech-icons/typescript.svg" alt=""></span>
+        <span class="floating-tech tech-node"><img src="assets/tech-icons/nodejs.svg" alt=""></span>
+        <span class="floating-tech tech-python"><img src="assets/tech-icons/python.svg" alt=""></span>
+        <span class="floating-tech tech-postgresql"><img src="assets/tech-icons/postgresql.svg" alt=""></span>
+        <span class="floating-tech tech-next"><img src="assets/tech-icons/nextjs.svg" alt=""></span>
+        <span class="floating-tech tech-html"><img src="assets/tech-icons/html5.svg" alt=""></span>
+        <span class="floating-tech tech-css"><img src="assets/tech-icons/css3.svg" alt=""></span>
+        <span class="floating-tech tech-git"><img src="assets/tech-icons/git.svg" alt=""></span>
+        <span class="floating-tech tech-supabase"><img src="assets/tech-icons/supabase.svg" alt=""></span>
+        <span class="floating-tech tech-powerbi"><img src="assets/tech-icons/powerbi.svg" alt=""></span>
+        <span class="floating-tech tech-github"><img src="assets/tech-icons/github.svg" alt=""></span>
+        <span class="floating-tech tech-npm"><img src="assets/tech-icons/npm.svg" alt=""></span>
+        <span class="floating-tech tech-vercel"><img src="assets/tech-icons/vercel.svg" alt=""></span>
+      </div>
+      <div class="hero-geometries" aria-hidden="true">
+        <span class="geo-square geo-square-one"></span>
+        <span class="geo-square geo-square-two"></span>
+        <span class="geo-circle geo-circle-one"></span>
+        <span class="geo-diamond geo-diamond-one"></span>
+        <span class="geo-ring geo-ring-one"></span>
+        <span class="geo-square geo-square-three"></span>
+        <span class="geo-square geo-square-four"></span>
+        <span class="geo-circle geo-circle-two"></span>
+        <span class="geo-diamond geo-diamond-two"></span>
+        <span class="geo-triangle geo-triangle-one"></span>
+        <span class="geo-cross geo-cross-one">+</span>
+        <span class="geo-cross geo-cross-two">+</span>
+        <span class="geo-square geo-square-five"></span>
+        <span class="geo-square geo-square-six"></span>
+        <span class="geo-circle geo-circle-three"></span>
+        <span class="geo-circle geo-circle-four"></span>
+        <span class="geo-diamond geo-diamond-three"></span>
+        <span class="geo-ring geo-ring-two"></span>
+        <span class="geo-triangle geo-triangle-two"></span>
+        <span class="geo-cross geo-cross-three">+</span>
+        <span class="geo-cross geo-cross-four">+</span>
+        <span class="geo-line geo-line-one"></span>
+      </div>
+      <div class="hero-grid" aria-hidden="true"></div>
+    </section>
+
+    <section class="about section-dark" id="sobre">
+      <div class="about-art">
+        <img src="assets/dev.gif" alt="José trabalhando no computador com um cachorro caramelo ao lado" data-pt-alt="José trabalhando no computador com um cachorro caramelo ao lado" data-en-alt="José working at a computer with a caramel-colored dog beside him">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow" data-pt="// Sobre mim" data-en="// About me">// Sobre mim</p>
+        <h2>Beyond the Code.</h2>
+        <p data-pt="Sou desenvolvedor Frontend e Full Stack e fundador da OnBox, uma plataforma SaaS de gestão de obras que desenvolvi da ideia à produção. Trabalho com React, Next.js, JavaScript e TypeScript, criando interfaces responsivas, componentes reutilizáveis e integrações com APIs REST e bancos relacionais." data-en="I’m a Frontend and Full-Stack Developer and the founder of OnBox, a construction management SaaS I built from concept to production. I work with React, Next.js, JavaScript, and TypeScript to create responsive interfaces, reusable components, and integrations with REST APIs and relational databases.">Sou desenvolvedor Frontend e Full Stack e fundador da OnBox, uma plataforma SaaS de gestão de obras que desenvolvi da ideia à produção. Trabalho com React, Next.js, JavaScript e TypeScript, criando interfaces responsivas, componentes reutilizáveis e integrações com APIs REST e bancos relacionais.</p>
+        <p data-pt="Minha experiência em operações, planejamento e tecnologia na construção civil me ajuda a entender as necessidades reais de cada negócio. Também desenvolvo aplicações internas, automações em Python e dashboards em Power BI para melhorar processos e apoiar decisões." data-en="My background in construction operations, planning, and technology helps me understand real business needs. I also build internal applications, Python automations, and Power BI dashboards to improve processes and support better decisions.">Minha experiência em operações, planejamento e tecnologia na construção civil me ajuda a entender as necessidades reais de cada negócio. Também desenvolvo aplicações internas, automações em Python e dashboards em Power BI para melhorar processos e apoiar decisões.</p>
+        <div class="about-actions">
+          <a class="text-link" href="#experiencia"><span data-pt="Conheça minha trajetória" data-en="Explore my experience">Conheça minha trajetória</span> <span>→</span></a>
+          <a class="text-link cv-link" href="curriculo.html" target="_blank" rel="noreferrer"><span data-pt="Currículo (em inglês)" data-en="Full resume">Currículo (em inglês)</span> ↗</a>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <div class="skills-bridge" aria-hidden="true">
+      <div class="hero-art">
+        <span class="floating-tech bridge-tech bridge-react"><img src="assets/tech-icons/react.svg" alt=""></span>
+        <span class="floating-tech bridge-tech bridge-js"><img src="assets/tech-icons/javascript.svg" alt=""></span>
+        <span class="floating-tech bridge-tech bridge-python"><img src="assets/tech-icons/python.svg" alt=""></span>
+        <span class="floating-tech bridge-tech bridge-postgresql"><img src="assets/tech-icons/postgresql.svg" alt=""></span>
+      </div>
+      <div class="hero-geometries">
+        <span class="geo-square bridge-shape bridge-square"></span>
+        <span class="geo-circle bridge-shape bridge-circle"></span>
+        <span class="geo-diamond bridge-shape bridge-diamond"></span>
+        <span class="geo-cross bridge-shape bridge-cross">+</span>
+      </div>
+    </div>
+
+    <section class="stack section-dark" id="tecnologias">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-pt="// Habilidades" data-en="// Skills">// Habilidades</p><div class="skills-title-row"><h2 data-pt="Minhas habilidades" data-en="My skills">Minhas habilidades</h2><button class="game-launch" type="button" data-pt="Vamos jogar?" data-en="Let’s play?">Vamos jogar?</button></div></div>
+        <div class="filter-row" role="group" aria-label="Filtrar tecnologias" data-pt-aria="Filtrar tecnologias" data-en-aria="Filter technologies">
+          <button class="filter active" data-filter="all" data-pt="Todas" data-en="All">Todas</button>
+          <button class="filter" data-filter="frontend">Frontend</button>
+          <button class="filter" data-filter="backend">Backend</button>
+          <button class="filter" data-filter="data" data-pt="Dados" data-en="Data">Dados</button>
+          <button class="filter" data-filter="automation" data-pt="Automação" data-en="Automation">Automação</button>
+        </div>
+      </div>
+      <div class="game-result" id="game-result" role="status" aria-live="polite" hidden></div>
+      <div class="memory-game" id="memory-game" hidden>
+        <div class="game-scoreboard" aria-live="polite">
+          <span><b data-pt="Pontos" data-en="Score">Pontos</b><strong id="game-score">0</strong></span>
+          <span><b data-pt="Pares" data-en="Pairs">Pares</b><strong id="game-pairs">0 / 10</strong></span>
+          <span><b data-pt="Erros" data-en="Mistakes">Erros</b><strong id="game-mistakes">0 / 10</strong></span>
+        </div>
+        <p class="game-instructions" data-pt="Encontre os 10 pares de tecnologias. Cada par vale 10 pontos; ao décimo erro, a rodada termina." data-en="Find all 10 technology pairs. Each match is worth 10 points; the round ends after 10 mistakes.">Encontre os 10 pares de tecnologias. Cada par vale 10 pontos; ao décimo erro, a rodada termina.</p>
+        <div class="memory-board" id="memory-board" aria-label="Jogo da memória" data-pt-aria="Jogo da memória" data-en-aria="Memory game"></div>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-item" data-category="frontend"><img class="tech-logo" src="assets/tech-icons/react.svg" alt="" aria-hidden="true"><b>React 19</b></div>
+        <div class="tech-item" data-category="frontend"><img class="tech-logo" src="assets/tech-icons/nextjs.svg" alt="" aria-hidden="true"><b>Next.js</b></div>
+        <div class="tech-item" data-category="frontend"><img class="tech-logo" src="assets/tech-icons/typescript.svg" alt="" aria-hidden="true"><b>TypeScript</b></div>
+        <div class="tech-item" data-category="backend"><img class="tech-logo" src="assets/tech-icons/nodejs.svg" alt="" aria-hidden="true"><b>Node.js</b><small>v24</small></div>
+        <div class="tech-item" data-category="backend"><img class="tech-logo" src="assets/tech-icons/postgresql.svg" alt="" aria-hidden="true"><b>PostgreSQL</b></div>
+        <div class="tech-item" data-category="backend"><img class="tech-logo" src="assets/tech-icons/supabase.svg" alt="" aria-hidden="true"><b>Supabase</b><small>Auth · DB · Storage · Realtime</small></div>
+        <div class="tech-item" data-category="frontend"><img class="tech-logo" src="assets/tech-icons/html5.svg" alt="" aria-hidden="true"><b>HTML5</b></div>
+        <div class="tech-item" data-category="frontend"><img class="tech-logo" src="assets/tech-icons/javascript.svg" alt="" aria-hidden="true"><b>JavaScript</b></div>
+        <div class="tech-item" data-category="frontend"><img class="tech-logo" src="assets/tech-icons/css3.svg" alt="" aria-hidden="true"><b>CSS3</b></div>
+        <div class="tech-item" data-category="data"><img class="tech-logo" src="assets/tech-icons/powerbi.svg" alt="" aria-hidden="true"><b>Power BI</b></div>
+        <div class="tech-item" data-category="data"><svg class="tech-logo sql-logo" viewBox="0 0 448 512" aria-hidden="true"><path d="M448 73.143v45.714C448 159.143 347.667 192 224 192S0 159.143 0 118.857V73.143C0 32.857 100.333 0 224 0s224 32.857 224 73.143zM448 176v102.857C448 319.143 347.667 352 224 352S0 319.143 0 278.857V176c48.125 33.143 136.208 48.572 224 48.572S399.874 209.143 448 176zm0 160v102.857C448 479.143 347.667 512 224 512S0 479.143 0 438.857V336c48.125 33.143 136.208 48.572 224 48.572S399.874 479.143 448 336z"/></svg><b>SQL</b></div>
+        <div class="tech-item" data-category="data"><img class="tech-logo excel-logo" src="assets/tech-icons/excel.svg" alt="" aria-hidden="true"><b>Excel</b></div>
+        <div class="tech-item" data-category="automation"><img class="tech-logo" src="assets/tech-icons/python.svg" alt="" aria-hidden="true"><b>Python</b><small data-pt="Automações e dados" data-en="Automation and data">Automações e dados</small></div>
+        <div class="tech-item" data-category="backend"><svg class="tech-logo library-icon api" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h5M12 16V8h3a2 2 0 0 1 2 2v1a2 2 0 0 1-2 2h-3M20 8v8M9 16v-5.5a2.5 2.5 0 0 0-5 0V16"/></svg><b>REST API</b></div>
+        <div class="tech-item" data-category="automation"><img class="tech-logo" src="assets/tech-icons/git.svg" alt="" aria-hidden="true"><b>Git</b></div>
+        <div class="tech-item" data-category="automation"><img class="tech-logo" src="assets/tech-icons/github.svg" alt="" aria-hidden="true"><b>GitHub</b></div>
+      </div>
+    </section>
+
+    <section class="projects section-light" id="projetos">
+      <div class="projects-stage">
+      <div class="project-haul">
+      <img class="project-puller" src="assets/corda.gif" alt="Cachorro puxando uma folha" data-pt-alt="Cachorro puxando uma folha" data-en-alt="Dog pulling a sheet">
+      <div class="project-sheet">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-pt="// Projetos" data-en="// Projects">// Projetos</p><h2 data-pt="Meus projetos" data-en="Selected projects">Meus projetos</h2></div>
+        <p data-pt="Ideias transformadas em ferramentas que resolvem problemas." data-en="Ideas turned into tools that solve real problems.">Ideias transformadas em ferramentas que resolvem problemas.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-featured">
+          <div class="project-preview preview-onbox"><img class="project-preview-image" src="assets/onbox.png" alt="Tela do OnBox, plataforma de gestão de obras" data-pt-alt="Tela do OnBox, plataforma de gestão de obras" data-en-alt="OnBox construction management platform screen"><span class="project-preview-caption" data-pt="Gestão de obras" data-en="Construction management">Gestão de obras</span></div>
+          <div class="project-info"><div><h3>OnBox</h3><p data-pt="Plataforma SaaS de gestão de obras que criei e já está em comercialização. A OnBox apoia a gestão de mais de 15 obras em um ambiente colaborativo, com informações centralizadas, diário de obra, atas de reunião e aquisição de insumos. Também pode ser usada gratuitamente em projetos pessoais." data-en="A construction management SaaS platform I created that is now commercially available. OnBox supports the management of more than 15 projects in a collaborative workspace, with centralized information, daily reports, meeting minutes, and supply purchasing. It is also free for personal projects.">Plataforma SaaS de gestão de obras que criei e já está em comercialização. A OnBox apoia a gestão de mais de 15 obras em um ambiente colaborativo, com informações centralizadas, diário de obra, atas de reunião e aquisição de insumos. Também pode ser usada gratuitamente em projetos pessoais.</p></div><a class="round-link" href="https://github.com/Jof92/onbox" target="_blank" rel="noreferrer" aria-label="Abrir repositório OnBox" data-pt-aria="Abrir repositório OnBox" data-en-aria="Open OnBox repository">↗</a></div>
+          <div class="tags"><span>React</span><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span></div>
+          <a class="project-visit" href="https://www.onboxapp.com.br/" target="_blank" rel="noreferrer"><span data-pt="Acessar plataforma" data-en="Visit platform">Acessar plataforma</span> ↗</a>
+        </article>
+
+        <article class="project-card project-featured">
+          <div class="project-preview preview-budget"><svg class="project-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="15" y="8" width="34" height="48" rx="5"/><path d="M23 18h18M23 27h5m8 0h5m-18 9h5m8 0h5m-18 9h5m8 0h5"/></svg><span class="preview-label" data-pt="ORÇAMENTOS DE OBRAS" data-en="CONSTRUCTION BUDGETS">ORÇAMENTOS DE OBRAS</span></div>
+          <div class="project-info"><div><h3 data-pt="Software de Orçamentos de Obras" data-en="Construction Budgeting Software">Software de Orçamentos de Obras</h3><p data-pt="Aplicativo contratado por um cliente para armazenar e atualizar os orçamentos de diversos empreendimentos. Projeto privado, desenvolvido sob demanda." data-en="A client commissioned app for storing and updating budgets across multiple developments. Private project, developed under contract.">Aplicativo contratado por um cliente para armazenar e atualizar os orçamentos de diversos empreendimentos. Projeto privado, desenvolvido sob demanda.</p></div></div>
+          <div class="tags"><span data-pt="Orçamentos" data-en="Budgets">Orçamentos</span><span data-pt="Projeto privado" data-en="Private project">Projeto privado</span></div>
+          <span class="project-visit project-private" data-pt="Desenvolvido sob contrato · Projeto privado" data-en="Built under contract · Private project">Desenvolvido sob contrato · Projeto privado</span>
+        </article>
+
+        <article class="project-card project-featured">
+          <div class="project-preview preview-automation preview-cost"><svg class="project-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 52h46M15 45V33h9v12m7 0V24h9v21m7 0V14h9v31M13 23l13-9 10 5 15-12"/><path d="M45 7h6v6"/></svg><span class="preview-label" data-pt="ÍNDICE DE CUSTOS" data-en="COST INDEX">ÍNDICE DE CUSTOS</span></div>
+          <div class="project-info"><div><h3>INCC API</h3><p data-pt="API que desenvolvi para coletar e disponibilizar dados atuais do INCC, facilitando o uso em sites e softwares da construção civil. O índice é uma das principais referências de custos do setor." data-en="An API I built to collect and provide current INCC data for construction websites and software. The index is one of the sector’s key cost references.">API que desenvolvi para coletar e disponibilizar dados atuais do INCC, facilitando o uso em sites e softwares da construção civil. O índice é uma das principais referências de custos do setor.</p></div><a class="round-link" href="https://github.com/Jof92/incc-api" target="_blank" rel="noreferrer" aria-label="Abrir repositório INCC API" data-pt-aria="Abrir repositório INCC API" data-en-aria="Open INCC API repository">↗</a></div>
+          <div class="tags"><span>JavaScript</span><span>API</span></div>
+          <a class="project-visit" href="https://github.com/Jof92/incc-api" target="_blank" rel="noreferrer"><span data-pt="Ver repositório" data-en="View repository">Ver repositório</span> ↗</a>
+        </article>
+
+        <article class="project-card project-featured">
+          <div class="project-preview preview-onbox preview-bot"><svg class="project-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="11" y="19" width="42" height="34" rx="9"/><path d="M32 10v9m-8 16h.1m16 0h.1M24 44h16M6 30v12m52-12v12"/><circle cx="32" cy="8" r="2"/></svg><span class="preview-label" data-pt="AUTOMAÇÃO DE TAREFAS" data-en="TASK AUTOMATION">AUTOMAÇÃO DE TAREFAS</span></div>
+          <div class="project-info"><div><h3>Informakon Auto</h3><p data-pt="Bot criado para operar dentro de um software e automatizar tarefas repetitivas, reduzindo o trabalho manual e agilizando o fluxo de trabalho." data-en="A bot built to work inside a software application and automate repetitive tasks, reducing manual work and streamlining the workflow.">Bot criado para operar dentro de um software e automatizar tarefas repetitivas, reduzindo o trabalho manual e agilizando o fluxo de trabalho.</p></div><a class="round-link" href="https://github.com/Jof92/Informakon_auto" target="_blank" rel="noreferrer" aria-label="Abrir repositório Informakon Auto" data-pt-aria="Abrir repositório Informakon Auto" data-en-aria="Open Informakon Auto repository">↗</a></div>
+          <div class="tags"><span data-pt="Automação" data-en="Automation">Automação</span><span>GitHub</span></div>
+          <a class="project-visit" href="https://github.com/Jof92/Informakon_auto" target="_blank" rel="noreferrer"><span data-pt="Ver repositório" data-en="View repository">Ver repositório</span> ↗</a>
+        </article>
+
+        <article class="project-card" data-more-project><div class="project-preview preview-budget"><span class="terminal"><b>FONECTA</b><br>&gt; <span data-pt="conectando pessoas" data-en="connecting people">conectando pessoas</span><br>&gt; <span data-pt="acionando fornecedores" data-en="contacting suppliers">acionando fornecedores</span><br><em>JavaScript</em></span></div>
+          <div class="project-info"><div><h3>Fonecta</h3><p data-pt="Aplicação em JavaScript para contato com fornecedores. Veja o projeto online." data-en="JavaScript app for contacting suppliers. See the live project.">Aplicação em JavaScript para contato com fornecedores. Veja o projeto online.</p></div><a class="round-link" href="https://github.com/Jof92/fonecta" target="_blank" rel="noreferrer" aria-label="Abrir repositório Fonecta" data-pt-aria="Abrir repositório Fonecta" data-en-aria="Open Fonecta repository">↗</a></div>
+          <div class="tags"><span>JavaScript</span><span data-pt="Aplicação web" data-en="Web app">Aplicação web</span></div>
+          <a class="project-visit" href="https://fonecta.vercel.app" target="_blank" rel="noreferrer"><span data-pt="Abrir demonstração" data-en="Open live demo">Abrir demonstração</span> ↗</a>
+        </article>
+        <article class="project-card" data-more-project>
+          <div class="project-preview legacy-preview"><img src="https://cdn.jsdelivr.net/gh/Jof92/Jof923@main/playtube2.png" alt="" aria-hidden="true"><b>PLAYTUBE</b></div>
+          <div class="project-info"><div><h3 data-pt="Playtube Vídeos" data-en="Playtube Videos">Playtube Vídeos</h3><p data-pt="Plataforma de vídeos com React, Axios, React Router e API." data-en="Video platform built with React, Axios, React Router, and an API.">Plataforma de vídeos com React, Axios, React Router e API.</p></div><a class="round-link" href="https://playtube85.vercel.app/" target="_blank" rel="noreferrer" aria-label="Abrir Playtube Vídeos" data-pt-aria="Abrir Playtube Vídeos" data-en-aria="Open Playtube Videos">↗</a></div>
+          <div class="tags"><span>React</span><span>API</span><span>Axios</span></div>
+          <a class="project-visit" href="https://playtube85.vercel.app/" target="_blank" rel="noreferrer"><span data-pt="Abrir projeto" data-en="Open project">Abrir projeto</span> ↗</a>
+        </article>
+        <article class="project-card" data-more-project>
+          <div class="project-preview legacy-preview"><img src="src/assets/img/ML.png" alt="" aria-hidden="true"><b>MARKETPLACE</b></div>
+          <div class="project-info"><div><h3 data-pt="Marketplace Online" data-en="Online Marketplace">Marketplace Online</h3><p data-pt="Aplicação de compras feita com React, Axios, React Router e API." data-en="Shopping app built with React, Axios, React Router, and an API.">Aplicação de compras feita com React, Axios, React Router e API.</p></div><a class="round-link" href="https://online-marketplace-react-js.vercel.app/" target="_blank" rel="noreferrer" aria-label="Abrir Marketplace Online" data-pt-aria="Abrir Marketplace Online" data-en-aria="Open Online Marketplace">↗</a></div>
+          <div class="tags"><span>React</span><span>API</span><span>Axios</span></div>
+          <a class="project-visit" href="https://online-marketplace-react-js.vercel.app/" target="_blank" rel="noreferrer"><span data-pt="Abrir projeto" data-en="Open project">Abrir projeto</span> ↗</a>
+        </article>
+        <article class="project-card" data-more-project>
+          <div class="project-preview legacy-preview"><img src="src/assets/img/shop.jpg" alt="" aria-hidden="true"><b>SITE DE VENDAS</b></div>
+          <div class="project-info"><div><h3 data-pt="Site de Vendas" data-en="Sales Website">Site de Vendas</h3><p data-pt="Projeto freelancer desenvolvido com HTML e CSS." data-en="Freelance website built with HTML and CSS.">Projeto freelancer desenvolvido com HTML e CSS.</p></div><a class="round-link" href="https://github.com/Jof92/SalesSite-NovoLar" target="_blank" rel="noreferrer" aria-label="Abrir repositório Site de Vendas" data-pt-aria="Abrir repositório Site de Vendas" data-en-aria="Open Sales Website repository">↗</a></div>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>Freelance</span></div>
+          <a class="project-visit" href="https://github.com/Jof92/SalesSite-NovoLar" target="_blank" rel="noreferrer"><span data-pt="Ver repositório" data-en="View repository">Ver repositório</span> ↗</a>
+        </article>
+        <article class="project-card" data-more-project>
+          <div class="project-preview legacy-preview"><img src="src/assets/img/PT.png" alt="" aria-hidden="true"><b>PORTFÓLIO</b></div>
+          <div class="project-info"><div><h3 data-pt="Portfólio antigo" data-en="Previous Portfolio">Portfólio antigo</h3><p data-pt="Versão anterior do portfólio, feita com HTML, CSS e JavaScript." data-en="Previous portfolio version built with HTML, CSS, and JavaScript.">Versão anterior do portfólio, feita com HTML, CSS e JavaScript.</p></div><a class="round-link" href="https://jof-portfolio.vercel.app/" target="_blank" rel="noreferrer" aria-label="Abrir portfólio antigo" data-pt-aria="Abrir portfólio antigo" data-en-aria="Open previous portfolio">↗</a></div>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a class="project-visit" href="https://jof-portfolio.vercel.app/" target="_blank" rel="noreferrer"><span data-pt="Abrir projeto" data-en="Open project">Abrir projeto</span> ↗</a>
+        </article>
+        <article class="project-card" data-more-project>
+          <div class="project-preview legacy-preview"><img src="src/assets/img/SM.png" alt="" aria-hidden="true"><b>SUPER MARIO RUN</b></div>
+          <div class="project-info"><div><h3>Super Mario Run</h3><p data-pt="Homenagem ao Super Mario feita com HTML, CSS e JavaScript." data-en="A tribute to Super Mario built with HTML, CSS, and JavaScript.">Homenagem ao Super Mario feita com HTML, CSS e JavaScript.</p></div><a class="round-link" href="https://supermariorun.vercel.app/" target="_blank" rel="noreferrer" aria-label="Abrir Super Mario Run" data-pt-aria="Abrir Super Mario Run" data-en-aria="Open Super Mario Run">↗</a></div>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a class="project-visit" href="https://supermariorun.vercel.app/" target="_blank" rel="noreferrer"><span data-pt="Abrir projeto" data-en="Open project">Abrir projeto</span> ↗</a>
+        </article>
+        <article class="project-card" data-more-project>
+          <div class="project-preview legacy-preview"><img src="src/assets/img/snake.png" alt="" aria-hidden="true"><b>HUNGRY SNAKE</b></div>
+          <div class="project-info"><div><h3>Hungry Snake</h3><p data-pt="Jogo clássico desenvolvido com HTML, CSS e JavaScript." data-en="Classic game built with HTML, CSS, and JavaScript.">Jogo clássico desenvolvido com HTML, CSS e JavaScript.</p></div><a class="round-link" href="https://github.com/Jof92/hungrySnake" target="_blank" rel="noreferrer" aria-label="Abrir repositório Hungry Snake" data-pt-aria="Abrir repositório Hungry Snake" data-en-aria="Open Hungry Snake repository">↗</a></div>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a class="project-visit" href="https://github.com/Jof92/hungrySnake" target="_blank" rel="noreferrer"><span data-pt="Ver repositório" data-en="View repository">Ver repositório</span> ↗</a>
+        </article>
+      </div>
+      <div class="projects-controls">
+        <button class="projects-page-up" type="button" aria-label="Projetos anteriores" data-pt-aria="Projetos anteriores" data-en-aria="Previous projects" hidden><span aria-hidden="true">↑</span></button>
+        <span class="projects-page-count" aria-live="polite">1 / 3</span>
+        <button class="projects-page-down" type="button" aria-label="Próximos projetos" data-pt-aria="Próximos projetos" data-en-aria="Next projects"><span aria-hidden="true">↓</span></button>
+      </div>
+      <dialog class="project-dialog" aria-labelledby="project-dialog-title">
+        <button class="project-dialog-close" type="button" aria-label="Fechar detalhes" data-pt-aria="Fechar detalhes" data-en-aria="Close project details">×</button>
+        <div class="project-dialog-media"></div>
+        <div class="project-dialog-copy"><p class="eyebrow" data-pt="// Projeto" data-en="// Project">// Projeto</p><h2 id="project-dialog-title"></h2><p class="project-dialog-description"></p><div class="project-dialog-tags"></div><div class="project-dialog-actions"><a class="project-dialog-link project-dialog-access" href="#" target="_blank" rel="noreferrer"><span data-pt="Acessar projeto" data-en="Access project">Acessar projeto</span> ↗</a><a class="project-dialog-link project-dialog-github" href="#" target="_blank" rel="noreferrer"><span>GitHub</span> ↗</a></div></div>
+      </dialog>
+      </div>
+      </div>
+      <span class="projects-scroll-hint" data-pt="Role para posicionar a folha" data-en="Scroll to pull the page into place">Role para posicionar a folha</span>
+      </div>
+    </section>
+
+    <section class="journey section-light" id="experiencia">
+      <div class="section-heading"><div><p class="eyebrow" data-pt="// Formação e experiência" data-en="// Education &amp; experience">// Formação e experiência</p><h2 data-pt="Uma trajetória entre gestão e tecnologia" data-en="A career spanning business and technology">Uma trajetória entre gestão e tecnologia</h2></div><p data-pt="Formei-me em Administração e, com o tempo, aproximei minha atuação da tecnologia. Trabalho com dados fiscais e contábeis, dashboards em Power BI, Excel avançado, desenvolvimento web e automação. Na OnBox, criei uma plataforma que já está em comercialização e participa da gestão de mais de 15 obras. Ela conecta equipes em um ambiente colaborativo, reúne informações e gera diários de obra, atas de reunião e controles de aquisição de insumos. Também está disponível gratuitamente para uso pessoal. Sigo cuidando da manutenção, apresentando o app e desenvolvendo melhorias a partir das necessidades de quem usa." data-en="I have a degree in Business Administration and gradually brought technology into my work. My experience includes tax and accounting data, Power BI dashboards, advanced Excel, web development, and automation. I created OnBox, a commercially available platform used to manage more than 15 construction projects. It gives teams a collaborative space to share information and create daily reports, meeting minutes, and supply purchase records. It is also free for personal use. I continue to maintain and present the app, and build improvements around users’ needs.">Formei-me em Administração e, com o tempo, aproximei minha atuação da tecnologia. Trabalho com dados fiscais e contábeis, dashboards em Power BI, Excel avançado, desenvolvimento web e automação. Na OnBox, criei uma plataforma que já está em comercialização e participa da gestão de mais de 15 obras. Ela conecta equipes em um ambiente colaborativo, reúne informações e gera diários de obra, atas de reunião e controles de aquisição de insumos. Também está disponível gratuitamente para uso pessoal. Sigo cuidando da manutenção, apresentando o app e desenvolvendo melhorias a partir das necessidades de quem usa.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-dot">01</span><p class="timeline-date">2014 — 2017</p><h3 data-pt="Administração de Empresas" data-en="Business Administration">Administração de Empresas</h3><p class="timeline-org" data-pt="FAMETRO / UNIFAMETRO · Bacharelado" data-en="FAMETRO / UNIFAMETRO · Bachelor’s degree">FAMETRO / UNIFAMETRO · Bacharelado</p><p class="timeline-description" data-pt="Formação que ampliou minha visão de negócios e me deu base para entender processos, custos e gestão." data-en="A degree that broadened my business perspective and grounded me in processes, costs, and management.">Formação que ampliou minha visão de negócios e me deu base para entender processos, custos e gestão.</p></article>
+        <article class="timeline-item"><span class="timeline-dot">02</span><p class="timeline-date" data-pt="Out. 2020 — Atual" data-en="Oct 2020 — Present">Out. 2020 — Atual</p><h3 data-pt="Operações, Planejamento e Tecnologia" data-en="Operations, Planning &amp; Technology">Operações, Planejamento e Tecnologia</h3><p class="timeline-org" data-pt="CDT Incorporações / Construtora Douglas · Construção civil" data-en="CDT Incorporações / Construtora Douglas · Construction">CDT Incorporações / Construtora Douglas · Construção civil</p><p class="timeline-description" data-pt="Analiso dados fiscais e contábeis, acompanho aquisições de suprimentos e preparo dashboards em Power BI. Também desenvolvo quantitativos e controles em planilhas avançadas de Excel." data-en="I analyze tax and accounting data, track supply purchasing, and build Power BI dashboards. I also prepare quantity takeoffs and controls in advanced Excel spreadsheets.">Analiso dados fiscais e contábeis, acompanho aquisições de suprimentos e preparo dashboards em Power BI. Também desenvolvo quantitativos e controles em planilhas avançadas de Excel.</p></article>
+        <article class="timeline-item"><span class="timeline-dot">03</span><p class="timeline-date">2022 — 2024</p><h3 data-pt="Análise e Desenvolvimento de Sistemas" data-en="Systems Analysis and Development">Análise e Desenvolvimento de Sistemas</h3><p class="timeline-org">UniFanor Wyden</p><p class="timeline-description" data-pt="Formação superior em análise e desenvolvimento de sistemas, com foco na criação de sistemas e soluções digitais." data-en="Higher education in systems analysis and development, focused on building software and digital solutions.">Formação superior em análise e desenvolvimento de sistemas, com foco na criação de sistemas e soluções digitais.</p></article>
+        <article class="timeline-item"><span class="timeline-dot">04</span><p class="timeline-date" data-pt="Out. 2022 — Abr. 2023" data-en="Oct 2022 — Apr 2023">Out. 2022 — Abr. 2023</p><h3 data-pt="Desenvolvimento Web Freelance" data-en="Freelance Web Development">Desenvolvimento Web Freelance</h3><p class="timeline-org">Gaspar Tintas</p><p class="timeline-description" data-pt="Criei um site de vendas com interfaces responsivas e analisei dados de tráfego para acompanhar o alcance e apoiar decisões comerciais." data-en="I built a sales website with responsive interfaces and analyzed traffic data to track reach and support business decisions.">Criei um site de vendas com interfaces responsivas e analisei dados de tráfego para acompanhar o alcance e apoiar decisões comerciais.</p></article>
+        <article class="timeline-item"><span class="timeline-dot">05</span><p class="timeline-date" data-pt="Out. 2025 — Atual" data-en="Oct 2025 — Present">Out. 2025 — Atual</p><span class="timeline-highlight" data-pt="Case de sucesso" data-en="Success story">Case de sucesso</span><h3>OnBox</h3><p class="timeline-org" data-pt="Fundador e desenvolvedor Full Stack" data-en="Founder and Full-Stack Developer">Fundador e desenvolvedor Full Stack</p><p class="timeline-description" data-pt="Plataforma SaaS em comercialização e presente na gestão de mais de 15 obras. Cria um ambiente colaborativo, centraliza informações e gera diários de obra e atas de reunião." data-en="A SaaS platform on the market and used to manage more than 15 construction projects. It creates a collaborative workspace, centralizes information, and generates daily reports and meeting minutes.">Plataforma SaaS em comercialização e presente na gestão de mais de 15 obras. Cria um ambiente colaborativo, centraliza informações e gera diários de obra e atas de reunião.</p><ul class="timeline-features"><li data-pt="Aquisições de insumos e outros recursos de gestão" data-en="Supply purchasing and other management tools">Aquisições de insumos e outros recursos de gestão</li><li data-pt="Gratuita para uso pessoal" data-en="Free for personal use">Gratuita para uso pessoal</li></ul><p class="timeline-description" data-pt="Cuido da manutenção, apresento a plataforma e sigo desenvolvendo melhorias." data-en="I maintain and present the platform and continue to build improvements.">Cuido da manutenção, apresento a plataforma e sigo desenvolvendo melhorias.</p></article>
+      </div>
+    </section>
+
+    <section class="contact section-dark" id="contato">
+      <div class="contact-content">
+        <p class="eyebrow" data-pt="// Contato" data-en="// Contact">// Contato</p>
+        <h2 data-pt="Vamos tirar sua próxima ideia do papel?" data-en="Let’s bring your next idea to life.">Vamos tirar sua próxima ideia do papel?</h2>
+        <p class="contact-lead" data-pt="Estou aberto a conversar sobre projetos, oportunidades e soluções para o seu negócio. Escolha um canal e vamos conversar." data-en="I’m open to discussing projects, opportunities, and solutions for your business. Choose a channel and let’s talk.">Estou aberto a conversar sobre projetos, oportunidades e soluções para o seu negócio. Escolha um canal e vamos conversar.</p>
+        <div class="contact-actions">
+          <a class="social-button contact-email" href="mailto:jof_frota@hotmail.com"><span data-pt="Enviar um e-mail" data-en="Send an email">Enviar um e-mail</span><b>jof_frota@hotmail.com ↗</b></a>
+          <div class="contact-socials">
+            <a class="social-icon-button" href="https://www.linkedin.com/in/jof-frota/" target="_blank" rel="noreferrer" aria-label="LinkedIn" data-pt-aria="Abrir LinkedIn" data-en-aria="Open LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.7H2V22h3.2V8.7ZM3.6 2a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM22 14.4c0-4-2.1-5.9-4.9-5.9a4.2 4.2 0 0 0-3.8 2.1V8.7h-3.2V22h3.2v-6.6c0-1.7.3-3.4 2.5-3.4s2.2 2 2.2 3.5V22h3.2l.8-7.6Z"/></svg></a>
+            <a class="social-icon-button" href="https://github.com/Jof92" target="_blank" rel="noreferrer" aria-label="GitHub" data-pt-aria="Abrir GitHub" data-en-aria="Open GitHub"><img src="assets/tech-icons/github.svg" alt="" aria-hidden="true"></a>
+            <a class="social-icon-button onbox-social" href="https://www.onboxapp.com.br/" target="_blank" rel="noreferrer" aria-label="OnBox" data-pt-aria="Acessar OnBox" data-en-aria="Visit OnBox"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 8.5 4.6v9.2L12 21.2l-8.5-4.6V7.4L12 2.8Z"/><path d="m3.9 7.7 8.1 4.5 8.1-4.5M12 12.2v8.4"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-visual" aria-hidden="true"><img src="assets/rabo.gif" alt=""></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>José Frota © <span id="year"></span></span><span data-pt="Desenvolvimento · Automação · Dados" data-en="Development · Automation · Data">Desenvolvimento · Automação · Dados</span><details class="version-menu"><summary data-pt="Versões" data-en="Versions">Versões</summary><a href="/historico/" data-pt="Versão 1.2" data-en="Version 1.2">Versão 1.2</a></details><a href="#inicio" data-pt="Voltar ao topo ↑" data-en="Back to top ↑">Voltar ao topo ↑</a></footer>
+</body>
 </html>
+
+

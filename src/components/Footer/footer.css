@@ -33,4 +33,12 @@ a:-webkit-any-link {
     vertical-align: middle;
     margin-left: 5px;
     }
+
+.new-portfolio-link {
+    display: inline-block;
+    margin-top: 8px;
+    color: #c7f36b;
+    font-size: .9rem;
+    font-weight: 600;
+}
   
