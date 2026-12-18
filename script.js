@@ -71,6 +71,7 @@
   const aboutSection = document.querySelector(".about");
   const floatingTech = [...hero.querySelectorAll(".floating-tech")];
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const gameOverDogUrl = new URL("./assets/dog.gif", import.meta.url).href;
   const siteAtmosphere = document.createElement("div");
   siteAtmosphere.className = "site-atmosphere";
   siteAtmosphere.setAttribute("aria-hidden", "true");
@@ -343,7 +344,7 @@
       gameResult.textContent = pt ? `Parabéns! Você encontrou todos os pares e fez ${score} pontos.` : `Great job! You found every pair and scored ${score} points.`;
       return;
     }
-    gameResult.innerHTML = `<div class="game-over-content"><img class="game-over-dog" src="assets/dog.gif" alt="${pt ? "Cachorro" : "Dog"}"><div class="game-over-message"><strong>${pt ? "Você perdeu" : "You lost"}</strong><span>${pt ? `Você encontrou ${matchedPairs} pares e fez ${score} pontos.` : `You found ${matchedPairs} pairs and scored ${score} points.`}</span><div class="game-over-actions"><button class="game-action game-retry" type="button">${pt ? "Jogar novamente" : "Play again"}</button><button class="game-action game-back" type="button">${pt ? "Voltar para habilidades" : "Back to skills"}</button></div></div></div>`;
+    gameResult.innerHTML = `<div class="game-over-content"><img class="game-over-dog" src="${gameOverDogUrl}" alt="${pt ? "Cachorro" : "Dog"}"><div class="game-over-message"><strong>${pt ? "Você perdeu" : "You lost"}</strong><span>${pt ? `Você encontrou ${matchedPairs} pares e fez ${score} pontos.` : `You found ${matchedPairs} pairs and scored ${score} points.`}</span><div class="game-over-actions"><button class="game-action game-retry" type="button">${pt ? "Jogar novamente" : "Play again"}</button><button class="game-action game-back" type="button">${pt ? "Voltar para habilidades" : "Back to skills"}</button></div></div></div>`;
     gameResult.querySelector(".game-retry").addEventListener("click", startGame);
     gameResult.querySelector(".game-back").addEventListener("click", () => {
       gameResult.hidden = true;
