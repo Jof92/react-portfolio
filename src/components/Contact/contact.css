@@ -199,3 +199,10 @@ form textarea {
     }
 }
 
+@media (max-width: 600px) {
+    .contact { gap: 1.5rem; padding: 16px; }
+    .contact-text h2 { font-size: clamp(2rem, 9vw, 3rem); }
+    .contact-form form input, .contact-form form textarea { box-sizing: border-box; }
+    .contact-list li { overflow-wrap: anywhere; }
+}
+

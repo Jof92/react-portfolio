@@ -154,9 +154,7 @@
   
   @media (max-width: 768px) {
 
-    .main-text{
-      width: 350px;
-    }
+    .main-text{ width: 100%; }
     .main-text h2 {
       font-size: 40px;
     }

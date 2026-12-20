@@ -275,6 +275,13 @@
       align-items: center;
       padding: 0px 5px;
     }
+
+@media (max-width: 600px) {
+    .container1 { padding: 24px 16px; height: auto; }
+    .radial-bars { justify-content: center; }
+    .radial-bars .radial-bar { width: 42%; min-width: 125px; margin: 6px; }
+    .radial-bar .text { text-align: center; left: 50%; transform: translateX(-50%); font-size: 14px; }
+}
   
     .container1 {
       width: 100%;

@@ -145,6 +145,47 @@
     }
 }
 
+@media (max-width: 700px) {
+    .header {
+        min-height: 64px;
+        padding: 10px 16px;
+        flex-wrap: wrap;
+    }
+    .logo { font-size: 24px; }
+    /* Navegação fixa na base da tela em celulares */
+    .header .navbar,
+    .header .navbar.open {
+        display: flex;
+        position: fixed;
+        top: auto;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 8px max(8px, env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        background: #051129;
+        border-top: 1px solid rgba(0, 238, 255, .35);
+        box-shadow: 0 -6px 20px rgba(0, 0, 0, .2);
+        z-index: 110;
+    }
+    .navbar a {
+        flex: 1;
+        width: auto;
+        margin: 0;
+        padding: 10px 2px;
+        font-size: clamp(10px, 2.8vw, 13px);
+        opacity: 1;
+        animation: none;
+        white-space: nowrap;
+        text-align: center;
+    }
+    .language-list { margin-left: auto; margin-right: 12px; }
+    .language-list img { width: 26px; height: 26px; margin-left: 8px; }
+    .hamburger { display: none; }
+}
+
 /* Animações */
 @keyframes slideRight {
     0% {

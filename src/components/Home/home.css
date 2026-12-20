@@ -258,4 +258,13 @@
     
 }
 
+@media (max-width: 600px) {
+    .home { min-height: 100svh; height: auto; padding: 100px 20px 48px; }
+    .home-content { height: auto; max-width: 100%; }
+    .home-content h1 { font-size: clamp(2rem, 10vw, 3rem); }
+    .home-content h3 { font-size: clamp(1.15rem, 5vw, 1.6rem); }
+    .home-content p { font-size: 16px; }
+    .neon-rings { width: min(72vw, 300px); height: min(72vw, 300px); margin-top: 28px; }
+}
+
 
