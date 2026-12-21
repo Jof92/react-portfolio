@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#171a43">
+  <title>Admin | José Frota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+  <script type="module" src="src/admin.js"></script>
+</head>
+<body>
+  <main class="admin-shell">
+    <a class="admin-back" href="/">← Voltar ao portfólio</a>
+    <header class="admin-heading"><div><p class="eyebrow">ÁREA RESTRITA</p><h1>Visitas ao portfólio</h1></div><button id="logout" class="secondary" hidden>Sair</button></header>
+    <section id="login-panel" class="panel login-panel">
+      <h2>Acesso do administrador</h2>
+      <p>Entre com <strong>email do adminstrador</strong>. Enviaremos um link de acesso para esse endereço.</p>
+      <form id="login-form"><label for="admin-email">E-mail</label><input id="admin-email" type="email" autocomplete="email" value="jof_frota@hotmail.com" required><button class="primary" type="submit">Enviar link de acesso</button></form>
+      <p id="login-status" class="status" aria-live="polite"></p>
+    </section>
+    <section id="dashboard" hidden>
+      <p id="dashboard-status" class="status" aria-live="polite"></p>
+      <div class="metric-grid">
+        <article class="metric panel"><span>Visitas</span><strong id="visits-count">—</strong><small>últimos 30 dias</small></article>
+        <article class="metric panel"><span>Tempo médio</span><strong id="avg-time">—</strong><small>por sessão</small></article>
+        <article class="metric panel"><span>Cliques</span><strong id="clicks-count">—</strong><small>últimos 30 dias</small></article>
+      </div>
+      <section class="panel table-panel"><div class="table-heading"><div><h2>Sessões recentes</h2><p>Localização estimada por IP; o endereço IP não é armazenado.</p></div><button id="refresh" class="secondary">Atualizar</button></div>
+        <div class="table-scroll"><table><thead><tr><th>Data</th><th>Local aproximado</th><th>Tempo</th><th>Cliques</th><th>Última atividade</th></tr></thead><tbody id="sessions-list"><tr><td colspan="5">Carregando…</td></tr></tbody></table></div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

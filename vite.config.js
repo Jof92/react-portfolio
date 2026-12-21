@@ -7,7 +7,7 @@ export default defineConfig({
   plugins: [react()],
   build: {
     rollupOptions: {
-      input: ['index.html', 'historico/index.html', 'curriculo.html'],
+    input: ['index.html', 'admin.html', 'privacidade.html', 'historico/index.html', 'curriculo.html'],
     },
   },
 })

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex"><title>Privacidade | José Frota</title>
+  <link rel="stylesheet" href="privacy.css">
+</head>
+<body><main>
+  <a href="/">← Voltar ao portfólio</a>
+  <h1>Privacidade e métricas</h1>
+  <p>Este portfólio registra visitas, tempo aproximado na página, cliques em links e botões e caminho acessado para entender como o site é usado. As métricas iniciam automaticamente; não há pergunta de aceite nem solicitação de GPS.</p>
+  <p>A localização é estimada a partir do IP pelo serviço ipwho.is e pode indicar cidade, região e país com imprecisão. O navegador não solicita GPS. O IP é usado para essa consulta e não é salvo pelo portfólio. O Supabase armazena os dados das sessões e o Resend pode enviar um aviso por e-mail ao administrador quando uma sessão termina.</p>
+  <p>Para recusar métricas futuras neste navegador, use o botão abaixo. Isso não apaga registros anteriores.</p>
+  <button id="revoke">Recusar métricas neste navegador</button><p id="result" aria-live="polite"></p>
+  <p>Contato para dúvidas ou solicitação de exclusão: <a href="mailto:jof_frota@hotmail.com">jof_frota@hotmail.com</a>.</p>
+</main><script>
+  document.querySelector('#revoke').addEventListener('click', () => {
+    localStorage.setItem('portfolio-analytics-consent', 'no');
+    sessionStorage.removeItem('portfolio-analytics-session');
+    sessionStorage.removeItem('portfolio-analytics-started');
+    document.querySelector('#result').textContent = 'Métricas recusadas neste navegador.';
+  });
+</script></body></html>
