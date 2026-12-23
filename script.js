@@ -42,20 +42,21 @@
     if (gameResult && gameFinished) {
       if (!roundWon) renderGameResult();
       else gameResult.textContent = language === "pt"
-        ? `ParabÃ©ns! VocÃª encontrou todos os pares e fez ${score} pontos.`
+        ? `Parabéns! Você encontrou todos os pares e fez ${score} pontos.`
         : `Great job! You found every pair and scored ${score} points.`;
     }
 
     const themeButton = document.querySelector(".theme-toggle");
     const isDark = document.body.classList.contains("dark-mode");
+    themeButton.textContent = isDark ? "☀" : "☾";
     themeButton.setAttribute("aria-label", language === "pt"
       ? (isDark ? "Ativar tema claro" : "Ativar tema escuro")
       : (isDark ? "Switch to light theme" : "Switch to dark theme"));
     themeButton.title = themeButton.getAttribute("aria-label");
     document.title = language === "pt" ? "José Frota | Desenvolvedor Full Stack" : "José Frota | Full-Stack Developer";
     document.querySelector('meta[name="description"]').content = language === "pt"
-      ? "Portfólio de José Frota — desenvolvimento Full Stack, automação e dados."
-      : "José Frota’s portfolio — Full-Stack development, automation, and data.";
+      ? "Portfólio de José Frota, desenvolvedor Full Stack e fundador da OnBox, plataforma SaaS com mais de 60 usuários ativos em mais de 20 projetos."
+      : "Portfolio of José Frota, Full-Stack Developer and founder of OnBox, a SaaS platform with 60+ active users across 20+ projects.";
     try {
       localStorage.setItem("portfolio-language", language);
     } catch {}
@@ -237,8 +238,7 @@
     const updateProjectMotion = () => {
       projectMotionFrame = 0;
       const sectionTop = window.scrollY + projectsSection.getBoundingClientRect().top;
-      const scrollRange = Math.max(1, window.innerHeight);
-      const progress = Math.min(1, Math.max(0, (window.scrollY - sectionTop) / scrollRange));
+      const progress = Math.min(1, Math.max(0, (window.scrollY + window.innerHeight - sectionTop) / window.innerHeight));
       const pullerWidth = projectPuller.getBoundingClientRect().width;
       const haulStart = window.innerWidth - pullerWidth * 0.6;
       const haulX = haulStart - progress * (window.innerWidth + pullerWidth * 0.4);
@@ -518,8 +518,21 @@
     sections.forEach(section => sectionObserver.observe(section));
   }
 
+  // Âncoras internas: o hero é sticky, então o salto padrão para #inicio
+  // pousa na seção Sobre. Rolamos manualmente para a posição real.
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener("click", event => {
+      const id = link.getAttribute("href").slice(1);
+      const target = id && document.getElementById(id);
+      if (!target) return;
+      event.preventDefault();
+      const top = id === "inicio"
+        ? 0
+        : target.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({ top, behavior: reduceMotion ? "auto" : "smooth" });
+      history.pushState(null, "", `#${id}`);
+    });
+  });
+
   document.getElementById("year").textContent = new Date().getFullYear();
 })();
-
-
-
