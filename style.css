@@ -590,3 +590,8 @@ body.dark-mode .testimonial p, body.dark-mode .testimonial strong { color: #eef0
   .project-grid .tags span { padding: 4px 7px; font-size: 8px; }
   .project-grid .project-visit { font-size: 9px; white-space: nowrap; }
 }
+
+/* Responsivo: ícones flutuantes fora do caminho do texto */
+@media (max-width: 1100px) {
+  .floating-tech { display: none; }
+}
