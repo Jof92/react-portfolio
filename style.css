@@ -580,3 +580,13 @@ body.dark-mode .testimonial { border-color: rgba(206,216,255,.16); border-left-c
 body.dark-mode .testimonial p, body.dark-mode .testimonial strong { color: #eef0ff; }
 @media (max-height: 620px) { .hero-photo { width: 84px; height: 84px; margin-bottom: 10px; } }
 @media (max-width: 700px) { .hero-photo { width: 96px; height: 96px; } .testimonial { padding: 18px; } }
+
+/* Polimento janela menor: ícones flutuantes e cards de projeto */
+@media (max-width: 1100px) {
+  .floating-tech { opacity: .28; pointer-events: none; }
+}
+@media (max-height: 620px) and (min-width: 701px) {
+  .preview-label { max-width: calc(100% - 16px); font-size: 8px; letter-spacing: .05em; text-align: center; }
+  .project-grid .tags span { padding: 4px 7px; font-size: 8px; }
+  .project-grid .project-visit { font-size: 9px; white-space: nowrap; }
+}

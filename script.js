@@ -514,7 +514,7 @@
         navLinks.forEach(link => link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`));
         nav.closest(".site-sidebar").classList.toggle("on-dark-section", entry.target.classList.contains("section-dark"));
       });
-    }, { rootMargin: "-35% 0px -55% 0px" });
+    }, { rootMargin: "-45% 0px -50% 0px" });
     sections.forEach(section => sectionObserver.observe(section));
   }
 
